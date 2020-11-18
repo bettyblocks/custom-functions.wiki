@@ -1,0 +1,24 @@
+# Welcome to the Custom Functions in Actions wiki!
+
+## 1. Introduction
+### [1.1. How it works/general schema]()
+### [1.2. Getting started with the Custom Functions]()
+
+## 2. GraphQL Mutations from Custom Functions
+### [2.1. Create single record]()
+### [2.2. Update single record]()
+### [2.3. Delete single record]()
+### [2.4. Create list of records]()
+### [2.5. Delete list of records]()
+### [2.6. Delete list of records]()
+
+## 3. How to talk to other API's
+### [3.1. HTTP requests]()
+
+## 4. Other pages/information
+### [4.1. Limitations]()
+### [4.2. Debug logging]()
+### [4.3. Error handling]()
+### [4.4. Custom web pack information]()
+### [4.5. Managing the functions.json]()
+
