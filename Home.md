@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 ### [1.1. How it works/general schema](https://github.com/bettyblocks/custom-functions/wiki/1.1.-How-it-works-general-schema)
-### [1.2. Getting started with the Custom Functions]()
+### [1.2. Getting started with Custom Functions](https://github.com/bettyblocks/custom-functions/wiki/1.2.-Getting-started-with-custom-functions)
 
 ## 2. GraphQL Mutations from Custom Functions
 ### [2.1. Create single record]()
