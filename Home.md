@@ -5,12 +5,13 @@
 ### [1.2. Getting started with Custom Functions](https://github.com/bettyblocks/custom-functions/wiki/1.2.-Getting-started-with-custom-functions)
 
 ## 2. GraphQL Mutations from Custom Functions
-### [2.1. Create single record]()
-### [2.2. Update single record]()
-### [2.3. Delete single record]()
-### [2.4. Create list of records]()
-### [2.5. Delete list of records]()
+### [2.1. Fetching data]()
+### [2.2. create single record ]()
+### [2.3. Update single record]()
+### [2.4. Delete single record]()
+### [2.5. Create list of records]()
 ### [2.6. Delete list of records]()
+### [2.7. Delete list of records]()
 
 ## 3. How to talk to other API's
 ### [3.1. HTTP requests]()
