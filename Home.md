@@ -13,12 +13,12 @@
 ### [2.6. Delete multiple records](https://github.com/bettyblocks/custom-functions/wiki/2.6.-Delete-multiple-records)
 
 ## 3. How to talk to other API's
-### [3.1. HTTP requests]()
+### [3.1. HTTP requests](https://github.com/bettyblocks/custom-functions/wiki/3.1.-HTTP-requests)
 
 ## 4. Other pages/information
-### [4.1. Limitations]()
-### [4.2. Debug logging]()
-### [4.3. Error handling]()
-### [4.4. Custom web pack information]()
-### [4.5. Managing the functions.json]()
+### [4.1. Limitations](https://github.com/bettyblocks/custom-functions/wiki/4.1.-limitations)
+### [4.2. Debug logging](https://github.com/bettyblocks/custom-functions/wiki/4.2.-Debug-logging)
+### [4.3. Error handling](https://github.com/bettyblocks/custom-functions/wiki/4.3.-Error-handling)
+### [4.4. Custom web pack information](https://github.com/bettyblocks/custom-functions/wiki/4.4.-Custom-web-pack-information)
+### [4.5. Managing the functions.json](https://github.com/bettyblocks/custom-functions/wiki/4.5.-Managing-the-functions.json)
 
